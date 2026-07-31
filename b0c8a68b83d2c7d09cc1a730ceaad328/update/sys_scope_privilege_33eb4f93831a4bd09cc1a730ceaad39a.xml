@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="IPLookup">b0c8a68b83d2c7d09cc1a730ceaad328</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 02:44:49</sys_created_on>
+        <sys_id>33eb4f93831a4bd09cc1a730ceaad39a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ScriptableRESTMessageClient.setStringParameterNoEscape</sys_name>
+        <sys_package display_value="IPLookup" source="x_1844295_iplook_0">b0c8a68b83d2c7d09cc1a730ceaad328</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">b0c8a68b83d2c7d09cc1a730ceaad328</sys_scope>
+        <sys_update_name>sys_scope_privilege_33eb4f93831a4bd09cc1a730ceaad39a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 02:44:49</sys_updated_on>
+        <target_name>ScriptableRESTMessageClient.setStringParameterNoEscape</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+</record_update>
